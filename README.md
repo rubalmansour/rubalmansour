@@ -13,6 +13,7 @@ I'm interested in artificial intelligence, software engineering, and building pr
 | [FORMA](https://github.com/rubalmansour/forma-showcase) | Interactive prototype for AI-assisted architectural design exploration |
 | [Samaa Mobile](https://github.com/rubalmansour/samaa-mobile-showcase) | Cybersecurity risk assessment and security policy case study |
 | [Enterprise Network Simulation](https://github.com/rubalmansour/enterprise-network-simulation) | Network design and simulation using Cisco Packet Tracer |
+| [Online Store Database](https://github.com/rubalmansour/online-store-database) | Relational database design, SQL queries, and coursework execution evidence |
 
 [Explore my complete portfolio →](https://github.com/rubalmansour/Portfolio)
 
